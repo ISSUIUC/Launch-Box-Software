@@ -1,0 +1,13 @@
+.pio
+.vscode
+/src/Receiver/log_checksum.h
+/src/Receiver/esp_eeprom_checksum.h
+/src/Receiver/log_format_AUTOGEN.h
+/src/ControlCenter/log_checksum.h
+/src/ControlCenter/esp_eeprom_checksum.h
+/src/ControlCenter/log_format_AUTOGEN.h
+**/.DS_Store
+*.launch
+*.bin
+*.pyc
+/test/fsm_test/output/*
