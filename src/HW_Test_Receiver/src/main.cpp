@@ -5,6 +5,7 @@
 #include "pins.h"
 
 #define DELAY 1000
+#define USER_INTERFACE_I2C_ADDRESS 0x40
 
 uint64_t loop_iteration = 0;
 
@@ -36,6 +37,22 @@ void loop() {
 #ifdef SIMPLE_LED_TEST
   digitalRead(LED_RED) == HIGH ? digitalWrite(LED_RED, LOW)
                                : digitalWrite(LED_RED, HIGH);
+#endif
+
+#ifdef I2C_SCAN
+  Serial.println("Beginning I2C Scan:");
+  for (int i = 0; i < 128; i++) {
+    Wire.beginTransmission(i);
+    if (i == USER_INTERFACE_I2C_ADDRESS) {
+      Wire.requestFrom(USER_INTERFACE_I2C_ADDRESS, 3);
+    }
+    if (!Wire.endTransmission()) {
+      Serial.print("Device found at: 0x");
+      Serial.println(i, HEX);
+    }
+  }
+  delay(1000);
+
 #endif
 
   delay(DELAY);
