@@ -1,1 +1,0 @@
-{ "name": "serialib", "version": "0.0.1", "build": { "srcFilter": "+<*.h> +<*.cpp>" } }
