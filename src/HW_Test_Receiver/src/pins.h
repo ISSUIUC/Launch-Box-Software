@@ -47,4 +47,6 @@
 // RESET_SW is wired to EN, not to a GPIO.
 #define RESET_SW (-1)
 
+#define USER_INTERFACE_I2C_ADDRESS 0x40
+
 #endif
