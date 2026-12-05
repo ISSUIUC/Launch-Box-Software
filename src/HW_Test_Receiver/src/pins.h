@@ -1,79 +1,50 @@
-#pragma once
+#ifndef _pins_h_
+#define _pins_h_
 
-// SPI sensor bus
-#define SPI_MISO 3
-#define SPI_MOSI 2
-#define SPI_SCK 1
+// ESP32-S3 ADC1 channel names shown on the schematic; values are GPIO numbers.
+#define ADC1_CH0 1
+#define ADC1_CH1 2
+#define ADC1_CH2 3
+#define ADC1_CH3 4
+#define ADC1_CH4 5
+#define ADC1_CH5 6
+#define ADC1_CH6 7
 
-// barometer chip select
-#define MS5611_CS 44
+#define BOOT_SW 0
+#define IGN2_SENSE ADC1_CH0
+#define IGN1_SENSE ADC1_CH1
+#define cmp_out_reg_rail ADC1_CH3
+#define cmp_in_reg_rail ADC1_CH4
+#define VPRYO_SENSE ADC1_CH5
 
-// magnetometer chip select
-#define MMC5983_CS 4
-#define MAG_INT 7
+#define CONTINUITY_1_LED 8
+#define CONTINUITY_2_LED 9
+#define ALARM 10
+#define FIRE_1 11
+#define FIRE_2 12
+#define SX1262_GPIO_2 13
+#define SX1262_GPIO_1 14
+#define LED_BLUE 15
+#define LED_GREEN 16
+#define LED_ORANGE 17
+#define LED_RED 18
 
-// IMU chip select, interrupt
-#define LSM_INT1 15
-#define LSM_INT2 42
-#define LSM6DSV320X_CS 43
+#define PG 21
+#define SX1262_BUSY 26
+#define SX1262_RESET 33
+#define SPI0_MISO 34
+#define SPI0_MOSI 35
+#define SPI0_SCK 36
+#define SX1262_TX_EN 37
+#define SX1262_RX_EN 38
+#define I2C_SDA 40
+#define I2C_SCL 41
+#define SMBUS_ALERT 42
+#define SX1262_CS 44
+#define NFAULT 47
+#define VBAT_ENABLE 48
 
-// i2c bus pins
-#define I2C_SDA 21
-#define I2C_SCL 26
+// RESET_SW is wired to EN, not to a GPIO.
+#define RESET_SW (-1)
 
-// Buzzer pins
-#define BUZZER_PIN 12
-#define BUZZER_CHANNEL 1
-
-// GPIO Expander pins
-#define EXP_RESET 13
-#define EXP_INT 48
-
-// GPS pins
-#define SAM_RESET 5
-
-// pyro pins
-#define PYRO_GLOBAL_ARM_PIN GpioAddress(0, 3)
-#define PYROA_FIRE_PIN GpioAddress(0, 0)
-#define PYROB_FIRE_PIN GpioAddress(0, 1)
-#define PYROC_FIRE_PIN GpioAddress(0, 7)
-#define PYROD_FIRE_PIN GpioAddress(0, 6)
-#define PYRO_PG GpioAddress(0, 4)
-
-// Continuity pins (on the ADC)
-#define SENSE_A 0
-#define SENSE_B 1
-#define SENSE_C 4
-#define SENSE_D 5
-
-// Voltage pins (on the ADC)
-#define PYRO_SENSE 2
-#define VCAP_SENSE 6
-#define VBAT_SENSE 7
-
-// E22 (radio)
-#define E22_CS 37
-#define E22_DI01 41
-#define E22_DI03 40
-#define E22_BUSY 38
-#define E22_RXEN 39
-#define E22_RESET 6
-
-// LEDs
-#define LED_BLUE   8
-#define LED_GREEN  9
-#define LED_ORANGE 10
-#define LED_RED    11
-
-// FLASH memory pins
-
-#define FLASH_CMD 47
-#define FLASH_CLK 16
-#define FLASH_DAT0 33
-#define FLASH_DAT1 34
-#define FLASH_DAT2 18
-#define FLASH_DAT3 17
-
-//Board to Board pins
-#define B2B_EN 36
-#define B2B_READY 35
+#endif
