@@ -1,23 +1,13 @@
-# Launch Box Code
+# Launch Box Software
 
-## Getting Started
+Firmware for the two Launch Box boards. Both carry an ESP32-S3-MINI-1U and an
+E22-900MM22S (SX1262) LoRa radio. 
 
-To begin, clone this repository onto your computer somewhere.
+## Build and flash
 
-### Command Line
-If you want to run SILSIM, you'll need `gcc` to be available on your path.
-On Linux/macOS, `gcc` should be preinstalled.
-On Windows, you'll need to install the newest version of MinGW-w64 and add its
-`\bin` directory to your PATH environment variable.
+    pio run -e hw_test_receiver            # build
+    pio run -e hw_test_receiver -t upload  # build and flash
+    pio run                                # build every target
 
-To build or flash the Launch Box targets using the PlatformIO CLI:
-- `pio run -e mcu_main_receiver` (or `-t upload`)
-- `pio run -e mcu_main_control_center` (or `-t upload`)
-- `pio run -e hw_test_receiver` (or `-t upload`)
-- `pio run -e hw_test_control_center` (or `-t upload`)
-
-To build all four targets at once, run `pio run`.
-
-Note that if you never directly installed PlatformIO and instead are just using
-the VSCode extension, these commands won't work until you install PlatformIO
-manually.
+Each hardware test is switched on with a `#define` (for example
+`SIMPLE_LED_TEST`) in `src/<target>/main.cpp`.
