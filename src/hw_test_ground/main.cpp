@@ -1,6 +1,6 @@
 #include <Arduino.h>
 #include <SPI.h>
-#include "pins.h"
+#include "common/pins.h"
 #include "print.h"
 
 #define WAIT_FOR_SERIAL

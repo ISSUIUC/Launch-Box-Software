@@ -1,9 +1,10 @@
 #ifndef _print_h_
 #define _print_h_
 #ifdef __cplusplus
-extern "C" {
+extern "C"
+{
 #endif
-void print(const char* c);
+    void print(const char *c);
 #ifdef __cplusplus
 }
 #endif

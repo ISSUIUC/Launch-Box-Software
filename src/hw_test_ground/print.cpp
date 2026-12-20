@@ -2,6 +2,7 @@
 
 #include "HardwareSerial.h"
 
-void print(const char* c) {
+void print(const char *c)
+{
     Serial.println(c);
 }
