@@ -6,6 +6,8 @@
 #include "common/pins.h"
 #include "common/i2c_util.h"
 
+#ifdef IS_RECEIVER
+
 #define WAIT_FOR_SERIAL
 
 #define MCU_TEST
@@ -244,3 +246,4 @@ void loop()
 
   delay(1000);
 }
+#endif

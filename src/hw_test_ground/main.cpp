@@ -3,6 +3,8 @@
 #include "common/pins.h"
 #include "print.h"
 
+#ifdef IS_GROUND
+
 #define WAIT_FOR_SERIAL
 
 // Tests
@@ -47,3 +49,5 @@ void loop()
     digitalWrite(LED_RED_IGNITER_2_ARMED, !light_state ? HIGH : LOW);
 #endif
 }
+
+#endif

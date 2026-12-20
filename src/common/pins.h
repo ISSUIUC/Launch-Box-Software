@@ -3,7 +3,7 @@
 #ifndef _pins_h_
 #define _pins_h_
 
-#ifdef IS_RECEIVER_TEST
+#ifdef IS_RECEIVER
 // ESP32-S3 ADC1 channel names shown on the schematic; values are GPIO numbers.
 #define ADC1_CH0 1
 #define ADC1_CH1 2
@@ -54,7 +54,7 @@
 
 #endif
 
-#ifdef IS_GROUND_TEST
+#ifdef IS_GROUND
 
 // using IO pin numbers from ESP32 (i.e IO5 is pin 5)
 #define BOOT_SW 0
