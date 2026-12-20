@@ -3,6 +3,9 @@
 Firmware for the two Launch Box boards. Both carry an ESP32-S3-MINI-1U and an
 E22-900MM22S (SX1262) LoRa radio. 
 
+Ground = control center
+Receiver = Remote ignitor
+
 ## Build and flash
 
     pio run -e hw_test_receiver            # build
